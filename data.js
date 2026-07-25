@@ -36,7 +36,7 @@ window.DASHBOARD_DATA = {
             {
               text: "為什麼不直接實作？",
               desc: "CI/CD 是一條多節點的流程，先補齊知識點才接得起來。",
-              done: false,
+              done: true,
             },
           ],
         },
